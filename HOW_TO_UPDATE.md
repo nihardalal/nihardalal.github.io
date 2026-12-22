@@ -87,6 +87,16 @@ The page body is Markdown. To add a figure with zoom and a caption:
 
 For a GIF demo, drop the `.gif` in `assets/img/projects/` and include it the same way.
 
+## The fun page (`/fun/`)
+
+- **Recently watched** updates itself: the build reads the [Letterboxd RSS feed](https://letterboxd.com/niiharder/rss/) via `bin/fetch_letterboxd.py`, and the workflow also runs once a day, so new diary entries show up within ~24 h. Nothing to edit. (GitHub pauses scheduled workflows after 60 days with no commits; any push, or **Actions → Build and deploy site → Run workflow**, restarts it.)
+- **Photos:** put the image in `assets/img/fun/`, then add it to `_data/fun_photos.yml`:
+  ```yaml
+  - file: bouldering.jpg
+    caption: Bouldering at Columbus Bouldering Collective
+  ```
+  (Replace the `[]` the first time you add a photo.)
+
 ## Getting figures out of a paper
 
 The arXiv source (`https://arxiv.org/e-print/<id>`) is a `.tar.gz` with the original figure files. PNGs can be used directly; for PDF figures, export page 1 to PNG (e.g. `pdftoppm -png -r 150 -singlefile fig.pdf out`), around 1200 px wide for project pages and 600 px for publication thumbnails.

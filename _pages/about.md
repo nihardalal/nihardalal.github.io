@@ -25,7 +25,7 @@ latest_posts:
   enabled: false
 ---
 
-I'm a PhD candidate in the Department of Physics at The Ohio State University working in cosmology, advised by [Prof. Chris Hirata](https://physics.osu.edu/people/hirata.10) and working closely with Dr. Chun-Hao To.
+I'm a PhD candidate in the Department of Physics at The Ohio State University working in cosmology, advised by [Prof. Chris Hirata](https://physics.osu.edu/people/hirata.10) and working closely with [Dr. Chun-Hao To](https://chunhaoto.com/).
 
 Most of my work is aimed at getting precise cosmology out of the **Nancy Grace Roman Space Telescope**. I'm a member of the [Roman High Latitude Imaging Survey (HLIS) Cosmology Project Infrastructure Team](https://roman-hlis-cosmology.caltech.edu/), where I'm Commissioning Co-Deliverable Lead and Baryons Deliverable Lead. My research falls into three threads:
 
@@ -37,4 +37,4 @@ See my [research](/research/) overview, [publications](/publications/), and [CV]
 
 Before OSU, I earned B.S. degrees in mathematics and physics at Carnegie Mellon University, where I was a teaching assistant, resident assistant, and president of the Society of Physics Students. I care a lot about mentoring, and I'm part of the leadership team of OSU's Polaris mentorship program.
 
-I mostly grew up in Phoenix, Arizona and Bengaluru, Karnataka. Outside of physics I play and watch video games (an avid LoL esports fan), boulder, and enjoy board games, film, and live music.
+I mostly grew up in Phoenix, Arizona and Bengaluru, Karnataka. Outside of physics I play and watch video games (an avid LoL esports fan), boulder, and enjoy board games, puzzles, film (follow my [Letterboxd](https://letterboxd.com/niiharder/)), and live music. Find more about me in my [fun](/fun/) page!

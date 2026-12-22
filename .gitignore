@@ -22,3 +22,5 @@ __pycache__/
 
 # RenderCV output is built in CI, not committed
 assets/rendercv/rendercv_output/
+# Generated at build time by bin/fetch_letterboxd.py
+_data/letterboxd.json

@@ -1,13 +1,15 @@
 name: Build and deploy site
 
 # Every push builds the site (and the PDF CV) so mistakes show up as a red X on GitHub.
-# Only pushes to `master` are published: the built site is pushed to the `gh-pages` branch,
+# Only `master` is published (on push, manual run, or the daily schedule): the built site is pushed to the `gh-pages` branch,
 # which GitHub Pages serves (Settings -> Pages -> Source: Deploy from a branch -> gh-pages).
 on:
   push:
     branches: ["**"]
   pull_request:
   workflow_dispatch:
+  schedule:
+    - cron: "17 9 * * *" # daily rebuild so the Letterboxd widget on /fun/ stays current
 
 permissions:
   contents: write
@@ -62,6 +64,10 @@ jobs:
         if: steps.cv.outcome == 'failure'
         run: echo "::warning title=CV PDF not built::RenderCV could not render _data/cv.yml. Open the 'Render CV PDF' step log to see which entry is invalid."
 
+      # Recent films for the /fun/ page -> _data/letterboxd.json (never fails the build).
+      - name: Fetch Letterboxd diary
+        run: python3 bin/fetch_letterboxd.py niiharder 12
+
       - name: Build site
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick
@@ -77,7 +83,7 @@ jobs:
           touch _site/.nojekyll
 
       - name: Deploy to gh-pages
-        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: _site
