@@ -1,0 +1,33 @@
+{% comment %}
+  One concert card for the /fun/ page. Usage: {% include gig_card.liquid gig=entry %}
+  where `entry` comes from _data/concerts.yml (artist, photo, date, venue, city, spotify, note).
+{% endcomment %}
+{% assign gig = include.gig %}
+{% if gig.spotify %}
+  {% assign spotify_url = gig.spotify %}
+{% else %}
+  {% assign spotify_url = 'https://open.spotify.com/search/' | append: gig.artist | uri_escape %}
+{% endif %}
+<div class="gig">
+  <img
+    src="{{ '/assets/img/fun/' | append: gig.photo | relative_url }}"
+    alt="{{ gig.artist | escape }} live{% if gig.venue %} at {{ gig.venue | escape }}{% endif %}"
+    loading="lazy"
+    data-zoomable
+  >
+  <div class="gig-meta">
+    <div class="gig-artist">
+      {{ gig.artist }}
+      <a class="gig-spotify" href="{{ spotify_url }}" title="{{ gig.artist | escape }} on Spotify" aria-label="{{ gig.artist | escape }} on Spotify"
+        ><i class="fa-brands fa-spotify"></i
+      ></a>
+    </div>
+    {% if gig.venue or gig.city %}
+      <div class="gig-where">
+        {{ gig.venue }}{% if gig.venue and gig.city %} · {% endif %}{{ gig.city }}
+      </div>
+    {% endif %}
+    {% if gig.date %}<div class="gig-date">{{ gig.date | date: '%b %-d, %Y' }}</div>{% endif %}
+    {% if gig.note %}<div class="gig-note">{{ gig.note }}</div>{% endif %}
+  </div>
+</div>

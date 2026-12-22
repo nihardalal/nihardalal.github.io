@@ -9,7 +9,7 @@ nav_order: 4
 
 <!--
   Recently watched: generated from my Letterboxd RSS feed at build time by bin/fetch_letterboxd.py
-  (the site rebuilds daily). Photos: listed in _data/fun_photos.yml, files in assets/img/fun/.
+  (the site rebuilds daily). Concert diary: entries in _data/concerts.yml, photos in assets/img/fun/.
 -->
 
 ## Recently watched
@@ -43,19 +43,27 @@ nav_order: 4
 I log everything I watch on <a href="https://letterboxd.com/niiharder/">Letterboxd</a>.
 {% endif %}
 
-{% if site.data.fun_photos.size > 0 %}
+## Concert diary
 
-## Photos
+{% assign concerts = site.data.concerts | default: "" %}
+{% if concerts != "" and concerts.size > 0 %}
+{% assign dated = concerts | where_exp: "c", "c.date" | sort: "date" | reverse %}
+{% assign undated = concerts | where_exp: "c", "c.date == nil" %}
+{% assign by_year = dated | group_by_exp: "c", "c.date | date: '%Y-%m-%d' | slice: 0, 4" %}
 
-<div class="fun-photos">
-  {% for photo in site.data.fun_photos %}
-    <figure class="fun-photo">
-      {% assign photo_path = 'assets/img/fun/' | append: photo.file %}
-      {% include figure.liquid path=photo_path alt=photo.caption class="img-fluid rounded z-depth-1" zoomable=true %}
-      {% if photo.caption %}<figcaption class="caption">{{ photo.caption }}</figcaption>{% endif %}
-    </figure>
-  {% endfor %}
+{% for group in by_year %}
+<h3 class="gig-year">{{ group.name }}</h3>
+<div class="gig-grid">
+  {% for c in group.items %}{% include gig_card.liquid gig=c %}{% endfor %}
 </div>
+{% endfor %}
+
+{% if undated.size > 0 %}
+<h3 class="gig-year">{% if dated.size > 0 %}Date TBD{% endif %}</h3>
+<div class="gig-grid">
+  {% for c in undated %}{% include gig_card.liquid gig=c %}{% endfor %}
+</div>
+{% endif %}
 {% endif %}
 
 <style>
@@ -112,12 +120,42 @@ I log everything I watch on <a href="https://letterboxd.com/niiharder/">Letterbo
   .lb-more {
     font-size: 0.9rem;
   }
-  .fun-photos {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-    gap: 1.25rem;
+  .gig-year {
+    margin-top: 1.5rem;
   }
-  .fun-photo {
-    margin: 0;
+  .gig-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 1.25rem;
+    margin: 0.75rem 0 1.5rem;
+  }
+  .gig img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    cursor: zoom-in;
+  }
+  .gig-meta {
+    margin-top: 0.45rem;
+    font-size: 0.85rem;
+    line-height: 1.35;
+  }
+  .gig-artist {
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+  .gig-spotify {
+    color: #1db954 !important; /* Spotify green */
+    margin-left: 0.3rem;
+  }
+  .gig-where,
+  .gig-date,
+  .gig-note {
+    color: var(--global-text-color-light);
+  }
+  .gig-note {
+    font-style: italic;
   }
 </style>

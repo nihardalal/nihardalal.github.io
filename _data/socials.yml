@@ -14,3 +14,7 @@ letterboxd: # Letterboxd isn't built into jekyll-socials, so it's added as a cus
   logo: https://letterboxd.com/favicon.ico
   title: Letterboxd
   url: https://letterboxd.com/niiharder/
+spotify: # Spotify isn't built into jekyll-socials, so it's added as a custom link
+  logo: https://storage.googleapis.com/pr-newsroom-wp/1/2018/11/Spotify_Logo_CMYK_Green.png
+  title: Spotify
+  url: https://open.spotify.com/user/31gilkz76l3bxzelx72ry7rc3yg4

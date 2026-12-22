@@ -1,7 +1,0 @@
-# Photos for the /fun/ page.
-# 1. Put the image in assets/img/fun/ (JPG or PNG; ~1600 px on the long side is plenty).
-# 2. Add an entry below. Photos appear in this order. `caption` is optional.
-#
-# - file: bouldering.jpg
-#   caption: Bouldering at Columbus Bouldering Collective
-[]

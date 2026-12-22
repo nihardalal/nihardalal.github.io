@@ -1,0 +1,249 @@
+# Concert diary for the /fun/ page.
+#
+# One entry per show. Photos live in assets/img/fun/ (any orientation; the page crops
+# a 4:5 thumbnail and clicking it shows the full photo).
+#
+#   artist:  name as displayed                                      (required)
+#   photo:   file name in assets/img/fun/                           (required)
+#   date:    YYYY-MM-DD (use -01 if you don't remember the day); sorted newest first,
+#            grouped by year. Leave blank and it goes under "Date TBD".
+#   venue:   e.g. Newport Music Hall
+#   city:    e.g. Columbus, OH
+#   spotify: artist URL from Spotify (Share -> Copy link to artist). If blank, the
+#            Spotify icon opens a Spotify search for the artist instead.
+#   note:    optional one-liner (tour name, openers, a memory, ...)
+#
+# To add a show: drop the photo in assets/img/fun/ and copy an entry below.
+
+- artist: "Alvvays"
+  photo: alvvays.jpg
+  date: 2024-04-20
+  venue: Newport Music Hall
+  city: "Columbus, OH"
+  spotify: "https://open.spotify.com/artist/3kzwYV3OCB010YfXMF0Avt"
+  note: "Blue Rev Tour, with Jeremy & Patrick!"
+
+- artist: "Clairo"
+  photo: clairo.jpg
+  date: 2022-03-02
+  venue: Roxian Theatre
+  city: "Pittsburgh, PA"
+  spotify: "https://open.spotify.com/artist/3l0CmX0FuQjFxr8SK7Vqag"
+  note: "Sling Tour"
+
+- artist: "Dehd"
+  photo: dehd.jpg
+  date: 2023-06-10
+  venue: Scioto Mile
+  city: "Columbus, OH"
+  spotify: "https://open.spotify.com/artist/6yzuBFtT6dK2aQMZJZtcB1"
+  note: "Columbus Arts Festival! Free show :)"
+
+- artist: "Fenne Lily"
+  photo: fenne_lily.jpg
+  date: 2022-02-27
+  venue: Spirit Music Hall
+  city: "Pittsburgh, PA"
+  spotify: "https://open.spotify.com/artist/7iPH2BRBF9wKa6ljxvdext"
+  note: "Opening for Illuminati Hotties"
+
+- artist: "Folk Bitch Trio"
+  photo: folk_bitch_trio.jpg
+  date: 2026-06-18
+  venue: Nelsonville Music Festival
+  city: "Nelsonville, OH"
+  spotify: "https://open.spotify.com/artist/26jdbJyBkpr6LivDYvKp2r"
+  note: "Nelsonville Music Festival 2026 w/ Katherine & her sis!"
+
+- artist: "Geese"
+  photo: geese.jpg
+  date: 2026-06-18
+  venue: Nelsonville Music Festival
+  city: "Nelsonville, OH"
+  spotify: "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
+  note: "Nelsonville Music Festival 2026 w/ Katherine & her sis!"
+
+- artist: "Gillian Welch and David Rawlings"
+  photo: gillian_welch.jpg
+  date: 2026-06-19
+  venue: Nelsonville Music Festival
+  city: "Nelsonville, OH"
+  spotify: "https://open.spotify.com/artist/2H5elA2mJKrHmqkN9GSfkz"
+  note: "Nelsonville Music Festival 2026 w/ Katherine & her sis!"
+
+- artist: "Good Morning"
+  photo: good_morning.jpg
+  date: 2024-05-13
+  venue: The Van Buren  
+  city: "Phoenix, AZ"
+  spotify: "https://open.spotify.com/artist/2kMzxA8edU05hvMFU493zJ"
+  note: "One of my favorite bands of all time, opening for Waxahatchee!"
+
+- artist: "Hovvdy"
+  photo: hovvdy_cbus.jpg
+  date: 2025-03-20
+  venue: A&R Music Bar
+  city: "Columbus, OH"
+  spotify: "https://open.spotify.com/artist/59RNNqeEfkq3X5pfOQxZ3C"
+  note: "Second time seeing them, tons of fun! Tour for their self-titled album."
+
+- artist: "illuminati hotties"
+  photo: illuminati_hotties.jpg
+  date: 2022-02-27
+  venue: Spirit Music Hall
+  city: "Pittsburgh, PA"
+  spotify: "https://open.spotify.com/artist/3ztRX1UoIOsFqpD7dB6R8O"
+  note: "Let Me Do One More Tour"
+
+- artist: "it's murph"
+  photo: its_murph.jpg
+  date: 2026-04-06
+  venue: Kemba Live!
+  city: "Columbus, OH"
+  spotify: "https://open.spotify.com/artist/3zW0xazqnHoq9QV9zBROVC"
+  note: "Free OSU show with Heather and Mikel!"
+
+- artist: "The Japanese House"
+  photo: japanese_house.jpg
+  date: 2024-07-29
+  venue: Newport Music Hall
+  city: "Columbus, OH"
+  spotify: "https://open.spotify.com/artist/3IunaFjvNKj98JW89JYv9u"
+  note: "In the End It Always Does Tour"
+
+- artist: "Kate Bollinger"
+  photo: kate_bollinger.jpg
+  date: 2021-11-14
+  venue: Thunderbird Cafe
+  city: "Pittsburgh, PA"
+  spotify: "https://open.spotify.com/artist/4eArh1v6UwBbKkjdgHCned"
+  note: "Before she blew up, she was opening for Real Estate! I met her and bought a hoodie, she was so nice."
+
+- artist: "Lorde"
+  photo: lorde.jpg
+  date: 2022-08-27
+  venue: Wonderbus Music Festival
+  city: "Columbus, OH"
+  spotify: "https://open.spotify.com/artist/163tK9Wjr9P9DmM0AVK7lm"
+  note: "Wonderbus Music Festival 2022, right after moving to Columbus!"
+
+- artist: "Men I Trust"
+  photo: men_i_trust.jpg
+  date: 2022-11-08
+  venue: "The Athenaeum"
+  city: "Columbus, OH"
+  spotify: "https://open.spotify.com/artist/3zmfs9cQwzJl575W1ZYXeT"
+  note: "Best concert I've ever been to. Untourable Album Tour"
+
+- artist: "Mini Trees"
+  photo: mini_trees.jpg
+  date: 2022-06-02
+  venue: The Rebel Lounge
+  city: "Phoenix, AZ"
+  spotify: "https://open.spotify.com/artist/5gmk49M0KriLVEWOqAoqjH"
+  note: "Opening for Hovvdy! Also met her, super nice!"
+
+- artist: "Nimino"
+  photo: nimino.jpg
+  date: 2026-12-12
+  venue: The Van Buren
+  city: "Phoenix, AZ"
+  spotify: "https://open.spotify.com/artist/5x0R3zoC09GMiRJomoexLV"
+  note: "Super fun show!"
+
+- artist: "Ninajirachi"
+  photo: nina_jirachi.jpg
+  date: 2026-09-22
+  venue: Kemba Live!
+  city: "Columbus, OH"
+  spotify: "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR"
+  note: "Incredibly fun! Thanks to Melanie for the tickets! With Melanie and Mikel!"
+
+- artist: "Phoebe Bridgers"
+  photo: phoebe_bridgers.jpg
+  date: 2021-09-17
+  venue: Stage AE
+  city: "Pittsburgh, PA"
+  spotify: "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+  note: "Punisher Tour. Thanks to Brian for the tickets!"
+
+- artist: "Pool Kids"
+  photo: pool_kids.jpg
+  date: 2025-10-02
+  venue: A&R Music Bar
+  city: "Columbus, OH"
+  spotify: "https://open.spotify.com/artist/6yoW6SfviQ5D4Wa5jGxh7f"
+  note: "Great show, with Daniel Sharkey!"
+
+- artist: "Real Estate"
+  photo: real_estate.jpg
+  date: 2021-11-14
+  venue: Thunderbird Cafe
+  city: "Pittsburgh, PA"
+  spotify: "https://open.spotify.com/artist/41SQP16hv1TioVYqdckmxT"
+  note: "Really fun show!"
+
+- artist: "Snail Mail"
+  photo: snail_mail.jpg
+  date: 2022-09-04
+  venue: The Athenaeum
+  city: "Columbus, OH"
+  spotify: "https://open.spotify.com/artist/4QkSD9TRUnMtI8Fq1jXJJe"
+  note: "Second time seeing her, Momma was an opener. Valentine Tour"
+
+- artist: "STRFKR"
+  photo: strfkr.jpg
+  date: 2024-04-24
+  venue: Newport Music Hall
+  city: "Columbus, OH"
+  spotify: "https://open.spotify.com/artist/2Tz1DTzVJ5Gyh8ZwVr6ekU"
+  note: "An absolute party!"
+
+- artist: "Tanukichan"
+  photo: tanukichan.jpg
+  date: 2023-04-28
+  venue: Ace of Cups
+  city: "Columbus, OH"
+  spotify: "https://open.spotify.com/artist/7d0wUlQ0ZXIGFa0YzuBiR6"
+  note: "Awesome show, with Jeremy, Justin, and Michael N!"
+
+- artist: "TWEN"
+  photo: twen.jpg
+  date: 2026-03-18
+  venue: Rumba Cafe
+  city: "Columbus, OH"
+  spotify: "https://open.spotify.com/artist/7iyWvxyp2SxGg3L66TmHbO"
+  note: "Tons of fun, super energetic band - hope to see them again!"
+
+- artist: "Water From Your Eyes"
+  photo: water_from_your_eyes.jpg
+  date: 2026-04-24
+  venue: Ace of Cups
+  city: "Columbus, OH"
+  spotify: "https://open.spotify.com/artist/6hYlNLoZJg74dVhA8FHIc0"
+  note: "It's a Beautiful Place Tour. With Katherine!"
+
+- artist: "Waxahatchee"
+  photo: waxahatchee.jpg
+  date: 2024-05-13
+  venue: The Van Buren  
+  city: "Phoenix, AZ"
+  spotify: "https://open.spotify.com/artist/5IWCU0V9evBlW4gIeGY4zF"
+  note: "Such a fun show!"
+
+- artist: "Wednesday"
+  photo: wednesday_cbus.jpg
+  date: 2026-03-30
+  venue: King of Clubs
+  city: "Columbus, OH"
+  spotify: "https://open.spotify.com/artist/4j7DrazfBZLLD0OrVoAtEe"
+  note: "Second show on the Bleeds tour, just as magical. With Katherine and Alex!"
+
+- artist: "Wednesday"
+  photo: wednesday_dc.jpg
+  date: 2025-11-22
+  venue: The 9:30 Club
+  city: "Washington, DC"
+  spotify: "https://open.spotify.com/artist/4j7DrazfBZLLD0OrVoAtEe"
+  note: "Bleeds Tour, incredible show! Karly Hartzman's birthday, and someone proposed in a mosh pit. Also saw Wedenesday at 9:30 on a Saturday at 11:30 :)"
+

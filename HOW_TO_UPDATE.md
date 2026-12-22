@@ -90,12 +90,17 @@ For a GIF demo, drop the `.gif` in `assets/img/projects/` and include it the sam
 ## The fun page (`/fun/`)
 
 - **Recently watched** updates itself: the build reads the [Letterboxd RSS feed](https://letterboxd.com/niiharder/rss/) via `bin/fetch_letterboxd.py`, and the workflow also runs once a day, so new diary entries show up within ~24 h. Nothing to edit. (GitHub pauses scheduled workflows after 60 days with no commits; any push, or **Actions → Build and deploy site → Run workflow**, restarts it.)
-- **Photos:** put the image in `assets/img/fun/`, then add it to `_data/fun_photos.yml`:
+- **Concert diary:** put the photo in `assets/img/fun/`, then add an entry to `_data/concerts.yml`:
   ```yaml
-  - file: bouldering.jpg
-    caption: Bouldering at Columbus Bouldering Collective
+  - artist: "Snail Mail"
+    photo: snail_mail.jpg
+    date: 2025-04-12 # YYYY-MM-DD; use -01 if you don't remember the day
+    venue: Newport Music Hall
+    city: "Columbus, OH"
+    spotify: https://open.spotify.com/artist/... # optional; blank = Spotify search link
+    note: Lush tour # optional
   ```
-  (Replace the `[]` the first time you add a photo.)
+  Shows are grouped by year, newest first; ones without a date go at the end. Any photo orientation works (the card crops a 4:5 thumbnail; clicking shows the full photo).
 
 ## Getting figures out of a paper
 
