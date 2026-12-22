@@ -1,0 +1,17 @@
+# Colored journal badges on the publications list.
+# The key must match the `abbr` field of an entry in _bibliography/papers.bib.
+"JCAP":
+  url: https://iopscience.iop.org/journal/1475-7516
+  color: "#1f5f8b"
+
+"ApJ":
+  url: https://iopscience.iop.org/journal/0004-637X
+  color: "#8b1f3a"
+
+"PASJ":
+  url: https://academic.oup.com/pasj
+  color: "#2f7d4f"
+
+"arXiv":
+  url: https://arxiv.org
+  color: "#b31b1b"

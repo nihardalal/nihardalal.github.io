@@ -1,0 +1,68 @@
+{% comment %}
+  LOCAL ADDITION (not in al_folio_cv): renders RenderCV "normal" entries
+  (name, date | start_date/end_date, location, summary, highlights). Markdown allowed in name.
+  Styling mirrors cv/experience.liquid.
+{% endcomment %}
+
+<ul class="card-text font-weight-light list-group list-group-flush">
+  {% for entry in entries %}
+    {% capture start_date %}{{ entry.start_date }}{% endcapture %}
+    {% assign start_date = start_date | strip %}
+    {% capture end_date %}{{ entry.end_date }}{% endcapture %}
+    {% assign end_date = end_date | strip %}
+    {% capture point_date %}{{ entry.date }}{% endcapture %}
+    {% assign point_date = point_date | strip %}
+    {% if start_date != '' %}
+      {% assign start_year = start_date | split: '-' | first %}
+      {% assign end_year = end_date | split: '-' | first | default: 'Present' %}
+      {% if start_year == end_year %}
+        {% assign date = start_year %}
+      {% else %}
+        {% assign date = start_year | append: ' - ' | append: end_year %}
+      {% endif %}
+    {% elsif point_date != '' %}
+      {% assign date = point_date | split: '-' | first %}
+    {% else %}
+      {% assign date = null %}
+    {% endif %}
+    <li class="list-group-item">
+      <div class="row">
+        <div class="col-xs-2 col-sm-2 col-md-2 text-center date-column">
+          <table class="table-cv">
+            <tbody>
+              <tr>
+                <td>
+                  {% if date %}
+                    <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">{{ date }}</span>
+                  {% endif %}
+                </td>
+              </tr>
+              {% if entry.location %}
+                <tr>
+                  <td>
+                    <p class="location"><i class="fa-solid fa-location-dot iconlocation"></i> {{ entry.location }}</p>
+                  </td>
+                </tr>
+              {% endif %}
+            </tbody>
+          </table>
+        </div>
+        <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
+          <h6 class="title font-weight-bold ml-1 ml-md-4">{{ entry.name | markdownify | remove: '<p>' | remove: '</p>' }}</h6>
+          {% if entry.summary %}
+            <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}</h6>
+          {% endif %}
+          {% if entry.highlights %}
+            <ul class="items">
+              {% for item in entry.highlights %}
+                <li>
+                  <span class="item">{{ item | markdownify | remove: '<p>' | remove: '</p>' }}</span>
+                </li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+        </div>
+      </div>
+    </li>
+  {% endfor %}
+</ul>

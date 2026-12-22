@@ -1,16 +1,40 @@
 ---
+layout: about
+title: about
 permalink: /
-title: "Bio"
-excerpt: "About me"
-author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
+subtitle: PhD candidate in Physics, <a href="https://physics.osu.edu/">The Ohio State University</a>
+
+profile:
+  align: right
+  image: prof_pic.jpg
+  image_circular: false
+  more_info: >
+    <p>Department of Physics</p>
+    <p>The Ohio State University</p>
+    <p>Columbus, OH</p>
+
+selected_papers: true # lists papers marked selected={true} in _bibliography/papers.bib
+social: true # shows the links from _data/socials.yml
+
+announcements:
+  enabled: true # shows items from the _news folder
+  scrollable: true
+  limit: 5
+
+latest_posts:
+  enabled: false
 ---
 
-I'm a fifth year graduate student in the Department of Physics at the Ohio State University, with broad interests in cosmology. I am advised by Professor Chris Hirata, and work closely with Dr. Chun-Hao To. I'm a member of the [Roman High Latitude Imaging Survey Cosmology Project](https://roman-hlis-cosmology.caltech.edu/) Infrastructure Team, where I work on the point spread function of the telescope, and modeling baryonic feedback for cosmic shear. In the past, I've worked on using tSZ clusters from ACT and DES to constrain baryonic feedback. I'll be starting a DOE SCGSR at Argonne National Lab in the spring working with Dr. Andrew Hearin on more physical models for intrinsic alignments in simulations.    
+I'm a PhD candidate in the Department of Physics at The Ohio State University working in cosmology, advised by [Prof. Chris Hirata](https://physics.osu.edu/people/hirata.10) and working closely with Dr. Chun-Hao To.
 
-I recently graduated with a bachelors in mathematics and physics from Carnegie Mellon University, where I was active as a teaching assistant for 15-151/21-128. I was also a residential assistant at Stever House.
+Most of my work is aimed at getting precise cosmology out of the **Nancy Grace Roman Space Telescope**. I'm a member of the [Roman High Latitude Imaging Survey (HLIS) Cosmology Project Infrastructure Team](https://roman-hlis-cosmology.caltech.edu/), where I'm Commissioning Co-Deliverable Lead and Baryons Deliverable Lead. My research falls into three threads:
 
-I mostly grew up in Phoenix, Arizona and Bengaluru, Karnataka. I love playing and watching video games; I am an avid fan of LoL esports. I've also recently started bouldering indoors. My other interests include board games, film, and live music. 
+- **The Roman point spread function.** I lead development of [PSFSim](/projects/psfsim/), a physics-first ray-tracing simulator of Roman's PSF, and use it to prepare for commissioning (optical ghosts, focus calibration from diffraction spikes, mirror polarization).
+- **Baryonic feedback.** I use thermal Sunyaev–Zel'dovich galaxy clusters from ACT, with DES weak-lensing masses, to constrain how baryons reshape the matter power spectrum that cosmic shear measures.
+- **Intrinsic alignments.** Starting January 2027 I'll be a DOE SCGSR fellow at Argonne National Laboratory with Dr. Andrew Hearin, building accelerated, differentiable models of intrinsic alignments.
 
+See my [research](/research/) overview, [publications](/publications/), and [CV](/cv/).
+
+Before OSU, I earned B.S. degrees in mathematics and physics at Carnegie Mellon University, where I was a teaching assistant, resident assistant, and president of the Society of Physics Students. I care a lot about mentoring, and I'm part of the leadership team of OSU's Polaris mentorship program.
+
+I mostly grew up in Phoenix, Arizona and Bengaluru, Karnataka. Outside of physics I play and watch video games (an avid LoL esports fan), boulder, and enjoy board games, film, and live music.

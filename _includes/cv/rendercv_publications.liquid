@@ -1,0 +1,39 @@
+{% comment %}
+  LOCAL ADDITION (not in al_folio_cv): renders RenderCV publication entries
+  (title, authors[], journal, date, doi | url). Markdown allowed in authors (e.g. **N. Dalal**).
+  Styling mirrors cv/publications.liquid.
+{% endcomment %}
+
+<ul class="card-text font-weight-light list-group list-group-flush">
+  {% for entry in entries %}
+    {% if entry.doi %}
+      {% assign link = 'https://doi.org/' | append: entry.doi %}
+    {% else %}
+      {% assign link = entry.url %}
+    {% endif %}
+    {% capture pub_date %}{{ entry.date }}{% endcapture %}
+    {% assign pub_year = pub_date | strip | split: '-' | first %}
+    <li class="list-group-item">
+      <div class="row">
+        <div class="col-xs-2 col-sm-2 col-md-2 text-center">
+          {% if pub_year %}
+            <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">{{ pub_year }}</span>
+          {% endif %}
+        </div>
+        <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
+          <h6 class="title font-weight-bold ml-1 ml-md-4">
+            {% if link %}<a href="{{ link }}">{{ entry.title }}</a>{% else %}{{ entry.title }}{% endif %}
+          </h6>
+          {% if entry.authors %}
+            <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">
+              {{ entry.authors | join: ', ' | markdownify | remove: '<p>' | remove: '</p>' }}
+            </h6>
+          {% endif %}
+          {% if entry.journal %}
+            <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem"><em>{{ entry.journal }}</em></h6>
+          {% endif %}
+        </div>
+      </div>
+    </li>
+  {% endfor %}
+</ul>

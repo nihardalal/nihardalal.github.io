@@ -1,21 +1,18 @@
 ---
-layout: archive
-title: "Publications"
+layout: page
 permalink: /publications/
-author_profile: true
+title: publications
+description: Most recent first. Always-current lists are on <a href="https://inspirehep.net/authors/2838294">INSPIRE</a> and <a href="https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0003-2177-9407&sort=date+desc">NASA ADS</a>.
+nav: true
+nav_order: 2
 ---
 
-You can find my papers on [NASA ADS](https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0003-2177-9407&sort=date+desc) or [INSPIRE](https://inspirehep.net/authors/2838294)
+<!-- Entries come from _bibliography/papers.bib. See HOW_TO_UPDATE.md to add a paper. -->
 
-Here are my most recent papers:
+{% include bib_search.liquid %}
 
+<div class="publications">
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+{% bibliography %}
 
-{% include base_path %}
-
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+</div>

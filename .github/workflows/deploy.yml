@@ -1,0 +1,81 @@
+name: Build and deploy site
+
+# Every push builds the site (and the PDF CV) so mistakes show up as a red X on GitHub.
+# Only pushes to `master` are published: the built site is pushed to the `gh-pages` branch,
+# which GitHub Pages serves (Settings -> Pages -> Source: Deploy from a branch -> gh-pages).
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3.5"
+          bundler-cache: true
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      # Builds assets/rendercv/rendercv_output/Nihar_Dalal_CV.pdf from _data/cv.yml.
+      # If cv.yml has a mistake this step fails (see its log for the exact line) but the
+      # rest of the site still builds and deploys, so a CV typo never takes the site down.
+      - name: Render CV PDF
+        id: cv
+        continue-on-error: true
+        run: |
+          pip install "rendercv[full]"
+          rendercv render _data/cv.yml --settings assets/rendercv/settings.yaml
+          rm -f assets/rendercv/rendercv_output/*.typ
+          ls -l assets/rendercv/rendercv_output
+
+      - name: Upload CV PDF (downloadable from the Actions run page)
+        if: steps.cv.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: cv-pdf
+          path: assets/rendercv/rendercv_output/*.pdf
+
+      - name: Warn if CV PDF failed
+        if: steps.cv.outcome == 'failure'
+        run: echo "::warning title=CV PDF not built::RenderCV could not render _data/cv.yml. Open the 'Render CV PDF' step log to see which entry is invalid."
+
+      - name: Build site
+        run: |
+          sudo apt-get update && sudo apt-get install -y imagemagick
+          pip install --upgrade nbconvert
+          export JEKYLL_ENV=production
+          bundle exec jekyll build
+
+      - name: Purge unused CSS
+        run: |
+          npm install -g purgecss
+          purgecss -c purgecss.config.js
+
+      - name: Deploy to gh-pages
+        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: _site

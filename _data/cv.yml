@@ -1,0 +1,262 @@
+# =============================================================================
+#  Nihar Dalal — CV (single source of truth)
+#
+#  This one file drives BOTH:
+#    - the web CV page  (https://nihardalal.github.io/cv/)
+#    - the PDF CV       (rebuilt automatically by GitHub Actions on every push)
+#
+#  Format: RenderCV  (https://docs.rendercv.com/user_guide/yaml_input_structure/cv/)
+#  Entry types are picked by which keys you use:
+#    institution + area            -> education entry
+#    company + position            -> experience entry
+#    title + authors               -> publication entry
+#    name (+ date / highlights)    -> normal entry
+#    label + details               -> one-line entry
+#    bullet                        -> bullet entry
+#  Dates: "YYYY-MM" or "YYYY";  use  end_date: present  for ongoing items.
+#  Markdown works in text: **bold**, *italic*, [link](https://...)
+# =============================================================================
+
+cv:
+  name: Nihar Dalal
+  location: Columbus, OH
+  email: dalal.64@osu.edu
+  website: https://nihardalal.github.io
+  social_networks:
+    - network: GitHub
+      username: nihardalal
+    - network: ORCID
+      username: 0000-0003-2177-9407
+
+  sections:
+    # -------------------------------------------------------------------------
+    Education:
+      - institution: The Ohio State University
+        area: Physics
+        degree: PhD
+        location: Columbus, OH
+        start_date: 2022-08
+        end_date: 2028-05
+        highlights:
+          - "Advisor: Prof. Christopher Hirata"
+          - "PhD Candidate since August 2024; expected completion May 2028"
+          - "M.S. in Physics, August 2024 (GPA 4.0)"
+
+      - institution: Carnegie Mellon University
+        area: Mathematical Sciences and Physics
+        degree: BS
+        location: Pittsburgh, PA
+        start_date: 2018-08
+        end_date: 2022-05
+        highlights:
+          - "B.S. in Mathematical Sciences and B.S. in Physics, University and College Honors (QPA 3.87)"
+
+    # -------------------------------------------------------------------------
+    Research Experience:
+      - company: Argonne National Laboratory
+        position: DOE Office of Science Graduate Student Research (SCGSR) Fellow
+        location: Lemont, IL
+        start_date: 2027-01
+        end_date: 2027-10
+        highlights:
+          - "Project: *Accelerated Differentiable Intrinsic Alignment Modelling*, with Dr. Andrew Hearin"
+
+      - company: The Ohio State University, Department of Physics
+        position: Graduate Research Associate
+        location: Columbus, OH
+        start_date: 2022-08
+        end_date: present
+        highlights:
+          - "Lead developer of [PSFSim](https://github.com/Roman-HLIS-Cosmology-PIT/PSFSim), a physics-first ray-tracing simulator of the Roman Space Telescope point-spread function, including detector effects and optical perturbations"
+          - "Commissioning Co-Deliverable Lead and Baryons Deliverable Lead for the Roman High Latitude Imaging Survey (HLIS) Cosmology Project Infrastructure Team"
+          - "Led a constraint on baryonic feedback from ACT tSZ-selected clusters with DES weak-lensing mass calibration, using the Dark Matter + Baryon halo model"
+
+      - company: Carnegie Mellon University, McWilliams Center for Cosmology
+        position: Summer Undergraduate Research Fellow
+        location: Pittsburgh, PA
+        start_date: 2019-06
+        end_date: 2019-08
+        highlights:
+          - "Probing reionization with JWST, advised by Prof. Hy Trac"
+
+    # -------------------------------------------------------------------------
+    Fellowships and Awards:
+      - name: DOE Office of Science Graduate Student Research (SCGSR) Award
+        date: 2026
+      - name: OSU Department of Physics Teaching Award
+        date: 2024-04
+      - name: Carnegie Mellon University Honors; Mellon College of Science Honors
+        date: 2022-05
+      - name: CMU Summer Undergraduate Research Fellowship (SURF)
+        date: 2019-06
+
+    # -------------------------------------------------------------------------
+    # Full, always-current list:  https://inspirehep.net/authors/2838294
+    Publications:
+      # --- Refereed ---
+      - title: "Fisher Forecasts for Cosmological Yields from 3×2-point Analysis of the Roman Space Telescope High Latitude Imaging Survey"
+        authors: [K. Cao, D. H. Weinberg, V. Miranda, "**N. Dalal**", T. Eifler, J. Xu, H. Bowden, K. Markovič]
+        journal: ApJ 1010, 21
+        date: 2026
+        doi: 10.3847/1538-4357/ae9bc0
+
+      - title: "Deciphering Baryonic Feedback from ACT tSZ Galaxy Clusters"
+        authors: ["**N. Dalal**", C.-H. To, C. Hirata, T.-H. Shin, M. Hilton, S. Pandey, J. R. Bond]
+        journal: JCAP 03, 036
+        date: 2026
+        doi: 10.1088/1475-7516/2026/03/036
+
+      - title: "Deciphering Baryonic Feedback with Galaxy Clusters"
+        authors: [C.-H. To, S. Pandey, E. Krause, "**N. Dalal**", D. Anbajagane, D. H. Weinberg]
+        journal: JCAP 07, 037
+        date: 2024
+        doi: 10.1088/1475-7516/2024/07/037
+
+      # --- Submitted / preprints ---
+      - title: "PSFSim: PhySics First Simulations for the Point Spread Function of the Roman Space Telescope"
+        authors: ["**N. Dalal**", C. Hirata, C. Shiveshwarkar, A. Harbo Torres, C.-H. To, E. Moore, K. Laliotis, D. Kuhtenia, E. Macbeth]
+        journal: "Submitted to PASJ; arXiv:2609.28821"
+        date: 2026
+        url: https://arxiv.org/abs/2609.28821
+
+      - title: "The High-Latitude Wide-Area Imaging Survey of the Nancy Grace Roman Space Telescope"
+        authors: [Roman HLIS Project Infrastructure Team (D. Anbajagane et al.; 81 authors incl. **N. Dalal**)]
+        journal: "arXiv:2612.17930"
+        date: 2026
+        url: https://arxiv.org/abs/2612.17930
+
+      - title: "Robust Photometry for Roman High-Latitude Imaging Survey Cosmology Using Roman and Rubin Imaging"
+        authors: [C.-H. To, T.-H. Shin, C. Chang, C. Hirata, et al. (21 authors incl. **N. Dalal**)]
+        journal: "arXiv:2607.09849"
+        date: 2026
+        url: https://arxiv.org/abs/2607.09849
+
+      - title: "Modeling the Impact of Filter-Substrate Refraction in the Roman Point Spread Function"
+        authors: [F. Berlfein, R. Mandelbaum, T. Zhang, "**N. Dalal**", C. M. Hirata, C. Shiveshwarkar, A. Harbo Torres]
+        journal: "arXiv:2606.11305"
+        date: 2026
+        url: https://arxiv.org/abs/2606.11305
+
+    # -------------------------------------------------------------------------
+    Software:
+      - name: "[PSFSim](https://github.com/Roman-HLIS-Cosmology-PIT/PSFSim) — lead developer"
+        summary: "Physics-first simulations of the Roman Space Telescope point-spread function (with C. Hirata, C. Shiveshwarkar, A. Harbo Torres)"
+      - name: "[RomanDetection](https://github.com/Roman-HLIS-Cosmology-PIT/detection)"
+        summary: "Object detection software for Roman Space Telescope imaging"
+      - name: "[Piff](https://github.com/rmjarvis/Piff) — contributor"
+        summary: "PSF modeling software; tested and reviewed the Roman Space Telescope module (with M. Jarvis)"
+
+    # -------------------------------------------------------------------------
+    # Mark talk type at the end of the name, e.g. "— invited talk", "— poster"
+    Presentations:
+      - name: "University of Pennsylvania — invited talk"
+        date: 2026-10
+      - name: "Roman HLIS PIT Meeting, Arizona — *Commissioning the Roman Space Telescope*"
+        date: 2026-12
+      - name: "Princeton University (Baryons @ Princeton) — *Baryonic Feedback* — invited talk"
+        date: 2026-05
+      - name: "Ohio Cosmic Connections"
+        date: 2026-05
+      - name: "247th Meeting of the American Astronomical Society, Phoenix, AZ"
+        date: 2026-01
+      - name: "COSMO-25, Pittsburgh, PA"
+        date: 2025-10
+      - name: "University of Michigan Cluster Journal Club — invited talk"
+        date: 2025-09
+      - name: "Cosmic Ecosystems, Perimeter Institute — poster and lightning talk"
+        date: 2025-08
+      - name: "Cosmic Cartography with Roman"
+        date: 2025-07
+      - name: "Roman Science Conference"
+        date: 2024-06
+
+    # -------------------------------------------------------------------------
+    Teaching:
+      - company: The Ohio State University, Department of Physics
+        position: Co-Instructor, Physics 2050 (Polaris Mentorship Course)
+        start_date: 2025-08
+        end_date: 2026-05
+        highlights:
+          - "Ran the Polaris mentorship program, matching undergraduates with graduate-student mentors"
+          - "Designed weekly content on metacognition, succeeding in physics, research, and science communication"
+          - "Vetted and managed graduate-student-led research projects culminating in a departmental poster session"
+
+      - company: The Ohio State University, Department of Physics
+        position: Teaching Assistant, Physics 1201 (Electricity & Magnetism)
+        start_date: 2023-08
+        end_date: 2024-05
+        highlights:
+          - "Taught weekly recitations and labs, held office hours, and graded for ~50 students"
+
+      - company: Carnegie Mellon University, Department of Mathematical Sciences
+        position: Teaching Assistant, 21-127 Concepts of Mathematics and 15-151/21-128
+        start_date: 2020-08
+        end_date: 2022-05
+        highlights:
+          - "Taught weekly recitations, held office hours, and graded for ~100 students"
+
+      - company: Carnegie Mellon University, Office of Academic Development
+        position: Peer Tutor (National Tutoring Association certified)
+        start_date: 2019-06
+        end_date: 2022-05
+
+    # -------------------------------------------------------------------------
+    Mentorship:
+      - name: "David Kuhtenia — *Diffraction spikes as a focus-calibration tool for Roman*"
+        start_date: 2026-06
+        end_date: present
+      - name: "Elle Moore — *Detection validation for the Roman Space Telescope*"
+        start_date: 2026-04
+        end_date: present
+      - name: "Chloe Smith — *Sub-pixel response of the Roman Space Telescope*"
+        start_date: 2025-08
+        end_date: present
+      - name: "Kara DiLudovico — *Sub-pixel response of the Roman Space Telescope*"
+        start_date: 2025-05
+        end_date: present
+      - name: "Phoenix Avery-Sarian — NSF GRFP proposal, *Gamma rays and large-scale structure* (awarded; now at UW–Madison)"
+        start_date: 2025-08
+        end_date: 2026-01
+      - name: "Deeti Patel — *Cosmology with Type Ia supernovae* (Polaris)"
+        start_date: 2023-08
+        end_date: 2024-05
+
+    # -------------------------------------------------------------------------
+    Service and Leadership:
+      - name: "Commissioning Co-Deliverable Lead, Roman HLIS Cosmology PIT"
+        start_date: 2026-09
+        end_date: present
+      - name: "Baryons Deliverable Lead, Roman HLIS Cosmology PIT"
+        start_date: 2026-04
+        end_date: present
+      - name: "Polaris Mentorship Program — leadership team (2025–present); mentor (2023–2025)"
+        start_date: 2023-08
+        end_date: present
+      - name: "Graduate Student Representative, OSU Physics Graduate Studies Committee"
+        start_date: 2023-08
+        end_date: 2025-05
+      - name: "Physics Graduate Student Council, OSU"
+        start_date: 2023-08
+        end_date: 2024-08
+      - name: "Resident Assistant, Carnegie Mellon University"
+        start_date: 2019-08
+        end_date: 2022-05
+      - name: "President, Society of Physics Students, Carnegie Mellon University"
+        start_date: 2020-08
+        end_date: 2022-08
+
+    # -------------------------------------------------------------------------
+    Collaborations:
+      - bullet: "Roman HLIS Cosmology Project Infrastructure Team (Infrastructure Team member)"
+      - bullet: "Roman Science Collaboration"
+      - bullet: "Dark Energy Survey (DES)"
+      - bullet: "LSST Dark Energy Science Collaboration (DESC)"
+
+    # -------------------------------------------------------------------------
+    Skills:
+      - label: Programming
+        details: "Python, JAX"
+      - label: Astronomy software
+        details: "GalSim"
+      - label: Computing
+        details: "High-performance computing (HPC)"

@@ -1,0 +1,7 @@
+# Optional: link co-author names on the publications page to their websites.
+# Key = lowercase last name as it appears in papers.bib. Example:
+#
+# "hirata":
+#   - firstname: ["Christopher", "Chris", "C.", "C. M."]
+#     url: https://example.edu/~hirata
+{}
