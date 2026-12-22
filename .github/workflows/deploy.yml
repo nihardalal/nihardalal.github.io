@@ -21,23 +21,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3.5"
+          ruby-version: "3.3"
           bundler-cache: true
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: "20"
+          node-version: "24"
 
       # Builds assets/rendercv/rendercv_output/Nihar_Dalal_CV.pdf from _data/cv.yml.
       # If cv.yml has a mistake this step fails (see its log for the exact line) but the
@@ -53,7 +53,7 @@ jobs:
 
       - name: Upload CV PDF (downloadable from the Actions run page)
         if: steps.cv.outcome == 'success'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: cv-pdf
           path: assets/rendercv/rendercv_output/*.pdf
