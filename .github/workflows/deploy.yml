@@ -73,6 +73,8 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+          # Tell GitHub Pages to serve _site as-is instead of re-running its own Jekyll on it.
+          touch _site/.nojekyll
 
       - name: Deploy to gh-pages
         if: github.event_name == 'push' && github.ref == 'refs/heads/master'
