@@ -2,7 +2,7 @@
 layout: page
 title: Piff
 description: Contributor. PSF modeling code; tested and reviewed the Roman Space Telescope module.
-importance: 3
+importance: 6
 category: software
 github: rmjarvis/Piff
 ---

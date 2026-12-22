@@ -71,13 +71,35 @@ cv:
           - "Commissioning Co-Deliverable Lead and Baryons Deliverable Lead for the Roman High Latitude Imaging Survey (HLIS) Cosmology Project Infrastructure Team"
           - "Led a constraint on baryonic feedback from ACT tSZ-selected clusters with DES weak-lensing mass calibration, using the Dark Matter + Baryon halo model"
 
+      - company: Carnegie Mellon University, Department of Physics
+        position: Undergraduate Researcher, Belle II Experiment
+        location: Pittsburgh, PA
+        start_date: 2021-05
+        end_date: 2022-05
+        highlights:
+          - "*dE/dx particle identification at Belle II*, advised by Prof. Roy Briere"
+          - "Calibrated dE/dx measurements for all particle species using radiative Bhabha data from the SuperKEKB accelerator"
+          - "Studied how the choice of truncated mean affects dE/dx resolution, and improved measurements at drift-chamber cell boundaries"
+          - "Attended the Belle II Summer School"
+
+      - company: Argonne National Laboratory, High Energy Physics Division
+        position: DOE Science Undergraduate Laboratory Internship (SULI)
+        location: Lemont, IL (virtual)
+        start_date: 2020-05
+        end_date: 2020-08
+        highlights:
+          - "*Classification of Type Ia supernovae with machine learning*, advised by Dr. Steve Kuhlmann and Dr. Eve Kovacs, in association with the Dark Energy Survey"
+          - "Developed and compared random-forest and neural-network classifiers on DES supernova data, and derived constraints on the Hubble constant and dark energy equation of state"
+          - "Presented results to the Argonne HEP division and at a laboratory-wide event; poster at the 239th AAS Meeting (January 2022)"
+
       - company: Carnegie Mellon University, McWilliams Center for Cosmology
-        position: Summer Undergraduate Research Fellow
+        position: Summer Undergraduate Research Fellow (SURF)
         location: Pittsburgh, PA
         start_date: 2019-06
-        end_date: 2019-08
+        end_date: 2019-07
         highlights:
-          - "Probing reionization with JWST, advised by Prof. Hy Trac"
+          - "*Probing reionization with JWST*, advised by Prof. Hy Trac"
+          - "Modeled luminosity functions of high-redshift galaxies from simulations and observations to forecast James Webb Space Telescope observations"
 
     # -------------------------------------------------------------------------
     Fellowships and Awards:
@@ -141,8 +163,14 @@ cv:
     Software:
       - name: "[PSFSim](https://github.com/Roman-HLIS-Cosmology-PIT/PSFSim) — lead developer"
         summary: "Physics-first simulations of the Roman Space Telescope point-spread function (with C. Hirata, C. Shiveshwarkar, A. Harbo Torres)"
-      - name: "[RomanDetection](https://github.com/Roman-HLIS-Cosmology-PIT/detection)"
-        summary: "Object detection software for Roman Space Telescope imaging"
+      - name: "[roman-hlis-l2-driver](https://github.com/Roman-HLIS-Cosmology-PIT/roman-hlis-l2-driver) — contributor"
+        summary: "Level 2 processing of Roman images: destriping, outlier rejection, persistence flagging, and diffraction-spike masking"
+      - name: "[RomanImpreprocess](https://github.com/Roman-HLIS-Cosmology-PIT/romanimpreprocess) — contributor"
+        summary: "Preprocessing of Roman data and simulations prior to image combination"
+      - name: "[PyIMCOM](https://github.com/Roman-HLIS-Cosmology-PIT/pyimcom) — contributor"
+        summary: "Image combination (coaddition) software for the Roman Space Telescope"
+      - name: "[Cocoa](https://github.com/CosmoLike/cocoa) — contributor"
+        summary: "Cobaya–CosmoLike architecture for cosmological likelihood analyses"
       - name: "[Piff](https://github.com/rmjarvis/Piff) — contributor"
         summary: "PSF modeling software; tested and reviewed the Roman Space Telescope module (with M. Jarvis)"
 
@@ -205,9 +233,6 @@ cv:
       - name: "David Kuhtenia — *Diffraction spikes as a focus-calibration tool for Roman*"
         start_date: 2026-06
         end_date: present
-      - name: "Elle Moore — *Detection validation for the Roman Space Telescope*"
-        start_date: 2026-04
-        end_date: present
       - name: "Chloe Smith — *Sub-pixel response of the Roman Space Telescope*"
         start_date: 2025-08
         end_date: present
@@ -255,8 +280,10 @@ cv:
     # -------------------------------------------------------------------------
     Skills:
       - label: Programming
-        details: "Python, JAX"
-      - label: Astronomy software
-        details: "GalSim"
+        details: "Python, C++, JAX"
+      - label: Scientific software
+        details: "GalSim, Astropy"
       - label: Computing
-        details: "High-performance computing (HPC)"
+        details: "High-performance computing (HPC), Linux"
+      - label: Writing
+        details: "LaTeX"
