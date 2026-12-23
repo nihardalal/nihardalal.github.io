@@ -1,8 +1,8 @@
 ---
 layout: page
 title: Roman HLIS cosmology infrastructure
-description: Survey design, forecasts, and pipelines for Roman's High-Latitude Imaging Survey.
-img: assets/img/projects/hlis_footprint.png
+description: Forecasted performance on the amplitude of the power spectrum from weak lensing with the Roman Space Telescope.
+img: assets/img/projects/hlis_shear_precision.png
 importance: 3
 category: research
 ---
@@ -11,11 +11,11 @@ Roman will spend 520 days of its prime mission on a high-latitude wide-area surv
 
 <div class="row">
   <div class="col-sm-8 mx-auto mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/projects/hlis_footprint.png" title="HLIS survey footprint" class="img-fluid rounded z-depth-1" zoomable=true %}
+    {% include figure.liquid loading="eager" path="assets/img/projects/hlis_shear_precision.png" title="Forecast precision on the cosmic shear power spectrum amplitude" class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
 </div>
 <div class="caption">
-  The northern and southern fields of Roman's High-Latitude Wide-Area Survey, showing the wide, medium, and deep tiers. From the <a href="https://arxiv.org/abs/2612.17930">HLIS survey paper</a> (2026).
+  Forecast precision on the amplitude of the cosmic shear power spectrum in each tomographic bin, for fits up to ℓ<sub>max</sub> = 1000, 2000, and 4000. Dashed lines show the combined precision across all bins; the magenta curve shows the galaxy clustering power spectrum. From the <a href="https://arxiv.org/abs/2612.17930">HLIS survey paper</a> (2026).
 </div>
 
 **Papers**
