@@ -39,8 +39,8 @@ places:
     lon: -83.01838
   - name: "Si Señor"
     category: food
-    lat: 39.95740
-    lon: -83.00301
+    lat: 39.989147
+    lon: -83.045318
   - name: "Lavash"
     category: food
     lat: 40.02313
