@@ -4,9 +4,9 @@ module.exports = {
   output: "_site/assets/css/",
   skippedContentGlobs: ["_site/assets/**/*.html"],
   safelist: {
-    // Selectors containing these are always kept. The SciX dark-mode icon swap in
-    // assets/css/main.scss only matches once JS sets data-theme="dark", which the
-    // static HTML PurgeCSS scans never shows.
+    // Belt-and-braces for the SciX dark-mode icon swap in assets/css/main.scss. Note that
+    // PurgeCSS splits HTML into words at "/" and ".", so attribute selectors must match a
+    // single word (img[src*="scix"] works; img[src$="/icons/scix.png"] gets purged).
     greedy: [/scix/],
     standard: [
     "collapse",

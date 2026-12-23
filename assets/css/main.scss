@@ -41,7 +41,7 @@
 // SciX social icon: dark ring in light mode (scix.png), white ring in dark mode.
 // The image itself stays in place and is shifted out of view, showing the dark
 // version as its background instead (works in all browsers).
-html[data-theme="dark"] img[src$="/icons/scix.png"] {
+html[data-theme="dark"] img[src*="scix"] {
   object-position: -9999px 0;
   background: url("/assets/img/icons/scix-dark.png") center / contain no-repeat;
 }
