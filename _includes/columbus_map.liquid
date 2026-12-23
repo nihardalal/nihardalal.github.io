@@ -1,14 +1,15 @@
 {% comment %}
   Columbus Survival Guide map. Data: _data/columbus_guide.yml.
-  Leaflet version and integrity hashes come from third_party_libraries in _config.yml.
+  Leaflet JS version and hash come from third_party_libraries in _config.yml. The CSS is pinned
+  here to dist/leaflet.css: jsDelivr regenerates leaflet.min.css on the fly, so its hash drifts.
 {% endcomment %}
 {% assign guide = site.data.columbus_guide %}
 {% assign lf = site.third_party_libraries.leaflet %}
 <div class="cbus">
 <link
   rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/leaflet@{{ lf.version }}/dist/leaflet.min.css"
-  integrity="{{ lf.integrity.css }}"
+  href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
+  integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
   crossorigin="anonymous"
 >
 
