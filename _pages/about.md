@@ -27,9 +27,9 @@ latest_posts:
 
 I'm a PhD candidate in the Department of Physics at The Ohio State University working in cosmology, advised by [Prof. Chris Hirata](https://physics.osu.edu/people/hirata.10) and working closely with [Dr. Chun-Hao To](https://chunhaoto.com/).
 
-Most of my work is aimed at getting precise cosmology out of the **Nancy Grace Roman Space Telescope**. I'm a member of the [Roman High Latitude Imaging Survey (HLIS) Cosmology Project Infrastructure Team](https://roman-hlis-cosmology.caltech.edu/), where I'm Commissioning Co-Deliverable Lead and Baryons Deliverable Lead. My research falls into three threads:
+Most of my work is aimed at getting precise cosmology out of weak lensing with the **Nancy Grace Roman Space Telescope**. I'm a member of the [Roman High Latitude Imaging Survey (HLIS) Cosmology Project Infrastructure Team](https://roman-hlis-cosmology.caltech.edu/), where I'm Commissioning Co-Deliverable Lead and Baryons Co-Deliverable Lead. My research falls into three threads:
 
-- **The Roman point spread function.** I lead development of [PSFSim](/projects/psfsim/), a physics-first ray-tracing simulator of Roman's PSF, and use it to prepare for commissioning (optical ghosts, focus calibration from diffraction spikes, mirror polarization).
+- **The Roman point spread function and image processing** I lead development of [PSFSim](/projects/psfsim/), a physics-first ray-tracing simulator of Roman's PSF, and used it to prepare for commissioning. I also contribute to our image processing pipeline, which is optimized for precision weak lensing.  
 - **Baryonic feedback.** I use thermal Sunyaev–Zel'dovich galaxy clusters from ACT, with DES weak-lensing masses, to constrain how baryons reshape the matter power spectrum that cosmic shear measures.
 - **Intrinsic alignments.** Starting January 2027 I'll be a DOE SCGSR fellow at Argonne National Laboratory with Dr. Andrew Hearin, building accelerated, differentiable models of intrinsic alignments.
 

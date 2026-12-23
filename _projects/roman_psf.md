@@ -29,7 +29,7 @@ I lead development of **[PSFSim](/projects/psfsim/)**, which ray-traces Roman's 
   An optical ghost from a stray reflection: its wavefront (left) and resulting image on the detector (right). Ghosts like this are one of the commissioning applications studied with PSFSim.
 </div>
 
-As Commissioning Co-Deliverable Lead for the HLIS Cosmology PIT, I'm also working on using **diffraction spikes as a focus-calibration tool** and on the **sub-pixel response** of Roman's detectors, together with the undergraduate researchers I mentor.
+I'm also working on using **diffraction spikes as a focus-calibration tool** with OSU graduate student David Kuhtenia and on measuring the **sub-pixel response** of Roman's detector with a few undergraduate researchers I mentor.
 
 <div class="row">
   <div class="col-sm-12 mt-3">

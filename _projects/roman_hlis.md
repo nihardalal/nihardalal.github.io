@@ -7,7 +7,7 @@ importance: 3
 category: research
 ---
 
-Roman will spend 520 days of its prime mission on a high-latitude wide-area survey. As a member of the **HLIS Cosmology Project Infrastructure Team (PIT)**, I contribute to the tools and analyses that will turn those images into weak lensing cosmology: survey characterization, forecasts, PSF modeling, and photometry.
+Roman will spend 520 days of its prime mission on a high-latitude wide-area survey. As a member of the **HLIS Cosmology Project Infrastructure Team (PIT)**, I contribute to the tools and analyses that will turn those images into weak lensing cosmology: image processing, forecasts, PSF modeling, and theoretical modeling.
 
 <div class="row">
   <div class="col-sm-8 mx-auto mt-3 mt-md-0">

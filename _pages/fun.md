@@ -43,6 +43,10 @@ nav_order: 4
 I log everything I watch on <a href="https://letterboxd.com/niiharder/">Letterboxd</a>.
 {% endif %}
 
+## Puzzles
+
+I really enjoy solving puzzles. One of my favorite activities is [Puzzled Pint](https://puzzledpint.org/), where you meet up on the second Tuesday of the month to solve themed puzzles at a local bar. I also enjoy puzzle hunts, and have attempted a few with my friends [Quin](https://qabarr.com/) and [Molly](https://mollywolfson.github.io/), and with my sister [Roohi](https://roohidalal.github.io/)!
+
 ## Concert diary
 
 {% assign concerts = site.data.concerts | default: "" %}
