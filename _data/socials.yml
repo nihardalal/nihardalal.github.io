@@ -6,8 +6,8 @@ cv_pdf: /assets/rendercv/rendercv_output/Nihar_Dalal_CV.pdf # built automaticall
 inspirehep_id: 2838294
 orcid_id: 0000-0003-2177-9407
 github_username: nihardalal
-scix: # NASA ADS isn't built into jekyll-socials, so it's added as a custom link
-  logo: https://scixplorer.org/help/common/images/scix/FULLCOLORDARK-IsotypeNoBackground.svg
+scix: # custom entry (ADS/SciX isn't built into jekyll-socials); local icon because scixplorer.org blocks hotlinking
+  logo: /assets/img/icons/scix.png
   title: SciX/NASA ADS
   url: https://scixplorer.org/public-libraries/TtnrKwM0STmn94pG9l51Gw
 letterboxd: # custom entry (not jekyll-socials' built-in letterboxd_id) so it can use a full-color icon
