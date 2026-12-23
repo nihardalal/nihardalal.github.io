@@ -118,9 +118,6 @@ A running list of favorite spots in Columbus, put together by me, Will Luzsack, 
     border: 1px solid var(--global-divider-color);
     z-index: 0;
   }
-  html[data-theme="dark"] .cbus-map .leaflet-tile-pane {
-    filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.9);
-  }
   .cbus-map .leaflet-popup-content {
     color: #222;
   }

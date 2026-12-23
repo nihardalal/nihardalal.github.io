@@ -62,13 +62,30 @@
       });
     };
 
-    var map = L.map("cbus-map", { scrollWheelZoom: false });
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 19,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-    }).addTo(map);
+    var map = null, layers = {}, markers = {}, bounds = [];
+    var el = document.getElementById("cbus-map");
 
-    var layers = {}, markers = {}, bounds = [];
+    // Minimal Esri gray canvas basemap (no building outlines, no key needed), light or dark to
+    // match the site theme. "Base" is the map; "Reference" is a separate, lighter label layer.
+    var tileUrl = function (part) {
+      var dark = document.documentElement.getAttribute("data-theme") === "dark";
+      return "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_" +
+        (dark ? "Dark" : "Light") + "_Gray_" + part + "/MapServer/tile/{z}/{y}/{x}";
+    };
+
+    function init() {
+    if (map) return;
+    map = L.map(el, { scrollWheelZoom: false, maxZoom: 16 });
+    var base = L.tileLayer(tileUrl("Base"), {
+      maxZoom: 16,
+      attribution: 'Tiles &copy; <a href="https://www.esri.com/">Esri</a> &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors',
+    }).addTo(map);
+    var labels = L.tileLayer(tileUrl("Reference"), { maxZoom: 16 }).addTo(map);
+    new MutationObserver(function () {
+      base.setUrl(tileUrl("Base"));
+      labels.setUrl(tileUrl("Reference"));
+    }).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+
     guide.categories.forEach(function (c) {
       layers[c.key] = L.layerGroup().addTo(map);
     });
@@ -83,7 +100,7 @@
         (p.note ? "<br>" + esc(p.note) : "") +
         '<br><a href="' + gmaps + '" target="_blank" rel="noopener">Open in Google Maps</a>';
       var m = L.circleMarker([p.lat, p.lon], {
-        radius: 8, weight: 2, color: "#fff", fillColor: colors[p.category], fillOpacity: 0.95,
+        radius: 7, weight: 1.5, color: "#fff", fillColor: colors[p.category], fillOpacity: 0.95,
       }).bindPopup(html).bindTooltip(esc(p.name));
       m.addTo(layers[p.category]);
       markers[p.name] = { marker: m, cat: p.category };
@@ -94,13 +111,27 @@
 
     // Enable scroll-zoom only after the map is clicked, so the page still scrolls normally.
     map.on("click", function () { map.scrollWheelZoom.enable(); });
-    map.getContainer().addEventListener("mouseleave", function () { map.scrollWheelZoom.disable(); });
+    el.addEventListener("mouseleave", function () { map.scrollWheelZoom.disable(); });
+    document.querySelectorAll(".cbus-chip").forEach(function (btn) {
+      if (btn.getAttribute("aria-pressed") === "false") map.removeLayer(layers[btn.dataset.cat]);
+    });
+    }
+
+    // Only build the map (and fetch tiles) when it scrolls near the viewport.
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (entries) {
+        if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); init(); }
+      }, { rootMargin: "300px" });
+      io.observe(el);
+    } else {
+      init();
+    }
 
     document.querySelectorAll(".cbus-chip").forEach(function (btn) {
       btn.addEventListener("click", function () {
         var key = btn.dataset.cat, on = btn.getAttribute("aria-pressed") !== "true";
         btn.setAttribute("aria-pressed", on);
-        if (on) layers[key].addTo(map); else map.removeLayer(layers[key]);
+        if (map) { if (on) layers[key].addTo(map); else map.removeLayer(layers[key]); }
         var col = document.querySelector('.cbus-col[data-cat="' + key + '"]');
         if (col) col.classList.toggle("cbus-off", !on);
       });
@@ -108,6 +139,7 @@
 
     document.querySelectorAll(".cbus-link").forEach(function (a) {
       a.addEventListener("click", function () {
+        init();
         var m = markers[a.dataset.name];
         if (!m) return;
         if (!map.hasLayer(layers[m.cat])) {
