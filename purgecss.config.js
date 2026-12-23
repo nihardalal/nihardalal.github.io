@@ -3,7 +3,12 @@ module.exports = {
   css: ["_site/assets/css/*.css"],
   output: "_site/assets/css/",
   skippedContentGlobs: ["_site/assets/**/*.html"],
-  safelist: [
+  safelist: {
+    // Selectors containing these are always kept. The SciX dark-mode icon swap in
+    // assets/css/main.scss only matches once JS sets data-theme="dark", which the
+    // static HTML PurgeCSS scans never shows.
+    greedy: [/scix/],
+    standard: [
     "collapse",
     "collapsing",
     "show",
@@ -23,5 +28,6 @@ module.exports = {
     // and page chrome (scroll-progress bar, ToC) bleeds through a zoomed image.
     "medium-zoom-overlay",
     "medium-zoom-image--opened",
-  ],
+    ],
+  },
 };
