@@ -101,6 +101,15 @@ For a GIF demo, drop the `.gif` in `assets/img/projects/` and include it the sam
     note: Lush tour # optional
   ```
   Shows are grouped by year, newest first; ones without a date go at the end. Any photo orientation works (the card crops a 4:5 thumbnail; clicking shows the full photo).
+- **Columbus survival guide map:** add an entry to `_data/columbus_guide.yml`:
+  ```yaml
+  - name: "Lavash"
+    category: food # food, bars, climbing, movies, art, music (or add a new category at the top)
+    lat: 40.02313 # in Google Maps, right-click the spot and click the numbers to copy "lat, lon"
+    lon: -83.01391
+    note: "Get the shawarma." # optional
+  ```
+  Leave out `lat`/`lon` and the place is listed under the map without a pin; `closed: true` lists it as "(RIP)". The intro text is in `_pages/fun.md`.
 
 ## Getting figures out of a paper
 

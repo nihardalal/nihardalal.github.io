@@ -1,0 +1,213 @@
+# Columbus Survival Guide: shown as a map on /fun/ (see _includes/columbus_map.liquid).
+#
+# To add a place, copy an entry and fill in:
+#   name:     what shows on the map and in the list
+#   category: one of the keys under `categories` below
+#   lat, lon: coordinates. In Google Maps, right-click the spot and click the
+#             numbers at the top of the menu to copy "lat, lon". Leave both out
+#             and the place is listed under the map without a pin.
+#   note:     optional, shown in the pop-up and the list
+#   closed:   optional, true = listed with "(RIP)" and no pin
+#
+# Category colors can be any CSS color.
+
+categories:
+  - key: food
+    label: Restaurants
+    color: "#e4572e"
+  - key: bars
+    label: Bars & breweries
+    color: "#d99a00"
+  - key: climbing
+    label: Climbing
+    color: "#2e86ab"
+  - key: movies
+    label: Movies
+    color: "#7b2cbf"
+  - key: art
+    label: Art
+    color: "#d63384"
+  - key: music
+    label: Music
+    color: "#2a9d8f"
+
+places:
+  # ---- Restaurants ----
+  - name: "Joya's"
+    category: food
+    lat: 40.08717
+    lon: -83.01838
+  - name: "Si Señor"
+    category: food
+    lat: 39.95740
+    lon: -83.00301
+  - name: "Lavash"
+    category: food
+    lat: 40.02313
+    lon: -83.01391
+  - name: "Brown Bag Deli"
+    category: food
+    lat: 39.94429
+    lon: -82.99246
+  - name: "Everest"
+    category: food
+    lat: 40.08715
+    lon: -83.01779
+  - name: "Bonifacio"
+    category: food
+    lat: 39.99146
+    lon: -83.04928
+  - name: "Crispy Coop"
+    category: food
+    closed: true
+  - name: "Taj on 5th"
+    category: food
+    lat: 39.98813
+    lon: -83.03312
+  - name: "Brassica"
+    category: food
+    lat: 39.97629
+    lon: -83.00316
+  - name: "Cilantro"
+    category: food
+    lat: 40.06767
+    lon: -83.09184
+  - name: "Los Guachos"
+    category: food
+    lat: 40.06466
+    lon: -83.05743
+  - name: "Mikey's Late Night Slice"
+    category: food
+    lat: 39.98454
+    lon: -83.04446
+  - name: "Natalie's"
+    category: food
+    lat: 39.99092
+    lon: -83.03198
+  - name: "Dirty Frank's Hot Dog Palace"
+    category: food
+    lat: 39.95751
+    lon: -82.99509
+  - name: "Kitchen Social"
+    category: food
+    lat: 40.14775
+    lon: -82.97447
+  - name: "Tensuke Ramen"
+    category: food
+    lat: 40.05087
+    lon: -83.05148
+    note: "Or whatever the Tensuke Market cafe is called now."
+  - name: "Meshikou Ramen"
+    category: food
+    lat: 40.06513
+    lon: -83.05897
+  - name: "Ty Ginger Asian Bistro"
+    category: food
+    lat: 40.08417
+    lon: -83.14285
+  - name: "Whit's Frozen Custard"
+    category: food
+    lat: 40.03023
+    lon: -83.01569
+  - name: "Lox Bagel Shop"
+    category: food
+    lat: 39.97824
+    lon: -83.00309
+  - name: "Momo Ghar"
+    category: food
+    lat: 39.97210
+    lon: -83.00444
+    note: "At the North Market."
+  - name: "Loops"
+    category: food
+    lat: 39.99162
+    lon: -83.04086
+  - name: "Moy's"
+    category: food
+    lat: 40.00299
+    lon: -83.00849
+  - name: "['plas]"
+    category: food
+    lat: 39.98691
+    lon: -83.00474
+    note: "Pricey but good!"
+
+  # ---- Bars & breweries ----
+  - name: "The Bottle Shop (now called Cordial)"
+    category: bars
+    lat: 39.99022
+    lon: -83.01271
+  - name: "Seventh Son"
+    category: bars
+    lat: 39.98542
+    lon: -82.99990
+  - name: "Combustion"
+    category: bars
+    lat: 40.02257
+    lon: -83.01413
+  - name: "The Alibi"
+    category: bars
+    lat: 39.97956
+    lon: -83.00425
+  - name: "Derive"
+    category: bars
+    lat: 40.019505
+    lon: -83.011839
+  - name: "Club 20"
+    category: bars
+    lat: 40.01583
+    lon: -83.01107
+  - name: "Proof by the Alibi"
+    category: bars
+    lat: 40.015241
+    lon: -83.011431
+
+  # ---- Things to do ----
+  - name: "Bloc Garten"
+    category: climbing
+    lat: 39.95045
+    lon: -83.00797
+  - name: "Chambers Purely Boulders"
+    category: climbing
+    lat: 39.993203
+    lon: -83.038904
+  - name: "Vertical Adventures"
+    category: climbing
+    lat: 40.09862
+    lon: -82.99557
+  - name: "Gateway Film Center"
+    category: movies
+    lat: 39.99395
+    lon: -83.00631
+  - name: "Grandview Theater"
+    category: movies
+    lat: 39.98316
+    lon: -83.04507
+  - name: "Studio 35"
+    category: movies
+    lat: 40.02604
+    lon: -83.00183
+  - name: "Columbus Museum of Art"
+    category: art
+    lat: 39.96440
+    lon: -82.98778
+  - name: "Pizzuti Collection"
+    category: art
+    lat: 39.97512
+    lon: -83.00441
+    note: "Rotating exhibits by a single contemporary artist, and a recreated '70s reggae bar."
+  - name: "Ohio Theatre"
+    category: music
+    lat: 39.95989
+    lon: -82.99894
+    note: "Columbus Symphony."
+  - name: "Southern Theatre"
+    category: music
+    lat: 39.95606
+    lon: -82.99872
+    note: "ProMusica Columbus and Chamber Music Columbus."
+  - name: "OSU School of Music"
+    category: music
+    lat: 40.00090
+    lon: -83.00999
+    note: "OSU Symphony Orchestra and Wind Symphony concerts are usually decent quality and free to attend."

@@ -47,6 +47,14 @@ I log everything I watch on <a href="https://letterboxd.com/niiharder/">Letterbo
 
 I really enjoy solving puzzles. One of my favorite activities is [Puzzled Pint](https://puzzledpint.org/), where you meet up on the second Tuesday of the month to solve themed puzzles at a local bar. I also enjoy puzzle hunts, and have attempted a few with my friends [Quin](https://qabarr.com/) and [Molly](https://mollywolfson.github.io/), and with my sister [Roohi](https://roohidalal.github.io/)!
 
+## CCAPP's Declassified Columbus Survival Guide
+
+<!-- Your intro text goes here. Places live in _data/columbus_guide.yml. -->
+
+A running list of favorite spots in Columbus, put together by me, Will Luzsack, and many other CCAPP people. Click a pin or a name for details, and the category buttons to show or hide them. Columbus is a surprisingly fun place!
+
+{% include columbus_map.liquid %}
+
 ## Concert diary
 
 {% assign concerts = site.data.concerts | default: "" %}
@@ -71,6 +79,90 @@ I really enjoy solving puzzles. One of my favorite activities is [Puzzled Pint](
 {% endif %}
 
 <style>
+  .cbus-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.75rem 0;
+  }
+  .cbus-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.2rem 0.7rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--global-text-color);
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+  .cbus-chip[aria-pressed="false"] {
+    opacity: 0.4;
+  }
+  .cbus-dot {
+    display: inline-block;
+    width: 0.7rem;
+    height: 0.7rem;
+    border-radius: 50%;
+    border: 1px solid #fff;
+    margin-right: 0.35rem;
+    vertical-align: baseline;
+  }
+  .cbus-chip .cbus-dot {
+    margin-right: 0;
+  }
+  .cbus-map {
+    height: 460px;
+    border-radius: 6px;
+    border: 1px solid var(--global-divider-color);
+    z-index: 0;
+  }
+  html[data-theme="dark"] .cbus-map .leaflet-tile-pane {
+    filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.9);
+  }
+  .cbus-map .leaflet-popup-content {
+    color: #222;
+  }
+  .cbus-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 0.5rem 1.5rem;
+    margin: 1.25rem 0 2rem;
+    font-size: 0.9rem;
+  }
+  .cbus-list h4 {
+    font-size: 1rem;
+    margin: 0 0 0.3rem;
+  }
+  .cbus-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .cbus-list li {
+    margin-bottom: 0.2rem;
+  }
+  .cbus-off {
+    opacity: 0.4;
+  }
+  .cbus-link {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--global-theme-color);
+    cursor: pointer;
+    text-align: left;
+  }
+  .cbus-link:hover {
+    text-decoration: underline;
+  }
+  .cbus-closed {
+    text-decoration: line-through;
+  }
+  .cbus-note {
+    color: var(--global-text-color-light);
+  }
   .lb-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
